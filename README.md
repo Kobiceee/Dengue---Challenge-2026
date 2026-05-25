@@ -1,14 +1,14 @@
-# 🦟 Painel de Monitoramento Bioclimático de Dengue
+#  Painel de Monitoramento Bioclimático de Dengue
 
-## 🚀 Quick Start - Opção 1: Demonstração Imediata (Recomendado)
+##  Quick Start - Opção 1: Demonstração Imediata (Recomendado)
 
 Abra o arquivo **`demo.html`** diretamente no seu navegador:
 
 1. Localize: `c:\Users\hendr\OneDrive\Documentos\Coisas da Faculdade\CHALLENGE 2026\DENGUE  - Challenge\demo.html`
 2. Clique duas vezes ou arraste para o navegador
-3. ✨ Pronto! O painel estará funcionando 100%
+3.  Pronto! O painel estará funcionando 100%
 
-## 🔧 Opção 2: Modo Desenvolvimento (Vite + TypeScript)
+##  Opção 2: Modo Desenvolvimento (Vite + TypeScript)
 
 Se quiser usar a versão com Vite e TypeScript:
 
@@ -20,9 +20,9 @@ npm run dev
 
 Acesse: `http://localhost:5173`
 
-## 📋 O que Está Implementado
+##  O que Está Implementado
 
-### ✅ Funcionalidades Completas:
+###  Funcionalidades Completas:
 
 1. **Widget de Alerta em Tempo Real**
    - Nível de risco (Baixo/Médio/Alto/Crítico)
@@ -59,7 +59,7 @@ Acesse: `http://localhost:5173`
      - Crescimento de casos (tendência epidemiológica)
    - Resultado: % de risco + nível
 
-## 📊 Dados Simulados de Demonstração
+##  Dados Simulados de Demonstração
 
 Inclui dados realistas de São Paulo:
 - **Centro**: 45 casos (Risco Alto)
@@ -93,18 +93,18 @@ Dados climáticos:
    https://opendatasus.saude.gov.br/
    ```
 
-## 🎨 Design
+##  Design
 
 - **Responsivo**: Funciona em desktop, tablet e mobile
 - **Dark Mode**: Suporte automático ao tema escuro
 - **Acessível**: Cores com contraste suficiente
 - **Rápido**: Cache local por 30 minutos
 
-## 📦 Estrutura do Projeto
+##  Estrutura do Projeto
 
 ```
 DENGUE - Challenge/
-├── demo.html                 # ✨ Versão standalone (use esta!)
+├── demo.html                 #  Versão standalone (use esta!)
 ├── index.html                # HTML base
 ├── package.json              # Dependências
 ├── tsconfig.json             # Config TypeScript
@@ -115,7 +115,7 @@ DENGUE - Challenge/
     └── assets/               # Logos e imagens
 ```
 
-## 🛠️ Tecnologias
+##  Tecnologias
 
 - **Frontend**: TypeScript, Vite, HTML5, CSS3
 - **Visualização**: Charts nativo (sem dependências)
@@ -129,25 +129,25 @@ DENGUE - Challenge/
 - ✅ Safari 14+
 - ✅ Mobile browsers
 
-## 🔒 Privacidade
+##  Privacidade
 
 - Sem rastreamento
 - Sem cookies de terceiros
 - Dados salvos localmente no navegador
 - Cache de 30 minutos
 
-## 📝 Notas
+##  Notas
 
 - Dados de demonstração são simulados
 - Em produção, conectar às APIs reais
 - O algoritmo de risco pode ser ajustado conforme necessário
 - Suporta múltiplas cidades (apenas São Paulo na demo)
 
-## 🤝 Contribuições
+##  Contribuições
 
 Desenvolvido para o CHALLENGE 2026 - Dengue
 
-## 📧 Contato
+##  Contato
 
 Para mais informações, consulte a documentação das APIs:
 - DATASUS: https://datasus.saude.gov.br/
@@ -156,8 +156,8 @@ Para mais informações, consulte a documentação das APIs:
 
 ---
 
-**Status**: ✅ 100% Funcional
+**Status**:  100% Funcional
 
 **Última atualização**: 2026-05-24
 
-Aproveite o monitoramento! 🦟
+
