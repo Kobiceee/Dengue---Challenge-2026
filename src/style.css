@@ -1,0 +1,481 @@
+/* ============================================
+   PAINEL DE DENGUE - ESTILOS
+   ============================================ */
+
+:root {
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #fff;
+  --border: #e5e4e7;
+  --code-bg: #f4f3ec;
+  --accent: #aa3bff;
+  --accent-bg: rgba(170, 59, 255, 0.1);
+  --accent-border: rgba(170, 59, 255, 0.5);
+  --social-bg: rgba(244, 243, 236, 0.5);
+  --shadow: rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 16px/1.5 var(--sans);
+  letter-spacing: 0.16px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #9ca3af;
+    --text-h: #f3f4f6;
+    --bg: #16171d;
+    --border: #2e303a;
+    --code-bg: #1f2028;
+    --accent: #c084fc;
+    --accent-bg: rgba(192, 132, 252, 0.15);
+    --accent-border: rgba(192, 132, 252, 0.5);
+    --social-bg: rgba(47, 48, 58, 0.5);
+    --shadow: rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  font-family: var(--heading);
+  color: var(--text-h);
+  margin: 0 0 1rem 0;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+p {
+  margin: 0;
+}
+
+#app {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* PAINEL CONTAINER */
+.painel-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.painel-header {
+  background: linear-gradient(135deg, #FF6B6B 0%, #FF8C42 100%);
+  color: white;
+  padding: 3rem 2rem;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.painel-header h1 {
+  color: white;
+  margin-bottom: 0.5rem;
+}
+
+.painel-header p {
+  font-size: 1.1rem;
+  opacity: 0.95;
+}
+
+/* MAIN GRID */
+.painel-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+  background-color: var(--bg);
+}
+
+@media (max-width: 768px) {
+  .painel-grid {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+    gap: 1rem;
+  }
+}
+
+/* ALERT WIDGET */
+.alert-widget {
+  grid-column: 1 / -1;
+}
+
+.alert-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+  border-left: 5px solid;
+  transition: all 0.3s ease;
+}
+
+.alert-card:hover {
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.alert-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.alert-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.risk-percent {
+  font-size: 2.5rem;
+  font-weight: 700;
+  min-width: 100px;
+  text-align: right;
+}
+
+.alert-message {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.alert-location {
+  color: var(--text);
+  margin-bottom: 1rem;
+}
+
+.climate-info {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  font-size: 1rem;
+}
+
+.climate-info span {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+}
+
+/* HEATMAP SECTION */
+.heatmap-section {
+  grid-column: 1 / -1;
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+}
+
+.heatmap-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+}
+
+.heatmap-item {
+  border-radius: 8px;
+  padding: 1.5rem;
+  color: white;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.heatmap-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.heatmap-label {
+  font-weight: 700;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.heatmap-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* CLIMATE SECTION */
+.climate-section {
+  grid-column: 1 / -1;
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+}
+
+.climate-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1.5rem;
+}
+
+.climate-item {
+  background: linear-gradient(135deg, #667EEA 0%, #764BA2 100%);
+  border-radius: 8px;
+  padding: 1.5rem;
+  color: white;
+  text-align: center;
+}
+
+.climate-item label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  opacity: 0.9;
+  margin-bottom: 0.5rem;
+}
+
+.climate-value {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.climate-status {
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
+/* HISTORICAL SECTION */
+.historical-section {
+  grid-column: 1 / -1;
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+}
+
+.historical-chart {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  gap: 0.5rem;
+  height: 300px;
+  padding: 1rem 0;
+}
+
+.chart-bar-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  height: 100%;
+}
+
+.chart-bar {
+  width: 100%;
+  max-width: 30px;
+  background: linear-gradient(to top, #FF6B6B, #FF8C42);
+  border-radius: 4px 4px 0 0;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.chart-bar:hover {
+  background: linear-gradient(to top, #FF5252, #FF7F50);
+}
+
+.chart-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-top: 0.5rem;
+  color: var(--text);
+}
+
+.chart-value {
+  font-size: 0.75rem;
+  color: var(--text);
+  margin-top: 0.3rem;
+}
+
+/* NEIGHBORHOODS TABLE */
+.neighborhoods-section {
+  grid-column: 1 / -1;
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+}
+
+.neighborhoods-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.neighborhoods-table thead {
+  background-color: #f5f5f5;
+  border-bottom: 2px solid var(--border);
+}
+
+.neighborhoods-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.neighborhoods-table td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.neighborhoods-table tbody tr:hover {
+  background-color: #fafafa;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.35rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: white;
+  text-transform: uppercase;
+}
+
+.badge-baixo {
+  background-color: #4CAF50;
+}
+
+.badge-médio {
+  background-color: #FFC107;
+  color: #333;
+}
+
+.badge-alto {
+  background-color: #FF5722;
+}
+
+.badge-crítico {
+  background-color: #C62828;
+}
+
+/* INFO SECTION */
+.info-section {
+  grid-column: 1 / -1;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+  border-radius: 12px;
+  padding: 1.5rem;
+  border-left: 4px solid #667EEA;
+}
+
+.info-section ul {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+
+.info-section li {
+  margin: 0.5rem 0;
+  line-height: 1.6;
+}
+
+/* FOOTER */
+.painel-footer {
+  background-color: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 2rem;
+  margin-top: auto;
+  font-size: 0.9rem;
+}
+
+.painel-footer p {
+  margin: 0.5rem 0;
+}
+
+.painel-footer hr {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin: 1rem 0;
+}
+
+.painel-footer p:last-child {
+  font-size: 0.8rem;
+  opacity: 0.85;
+  margin-top: 1rem;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .painel-header {
+    padding: 2rem 1rem;
+  }
+
+  .painel-header h1 {
+    font-size: 1.75rem;
+  }
+
+  .alert-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .risk-percent {
+    text-align: left;
+    margin-top: 1rem;
+  }
+
+  .climate-info {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .historical-chart {
+    height: 200px;
+  }
+
+  .neighborhoods-table {
+    font-size: 0.85rem;
+  }
+
+  .neighborhoods-table th,
+  .neighborhoods-table td {
+    padding: 0.75rem 0.5rem;
+  }
+}
